@@ -1,0 +1,8 @@
+data/
+checkpoints/
+*.tgz
+*.pth
+*.pt
+*.pkl
+*.tar
+*.tar.gz
